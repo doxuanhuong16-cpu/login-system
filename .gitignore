@@ -1,0 +1,22 @@
+﻿# Flutter
+flutter/login/build/
+flutter/login/.dart_tool/
+flutter/login/.firebase/
+flutter/login/.flutter-plugins
+flutter/login/.flutter-plugins-dependencies
+
+# Java / Spring
+java/backend/target/
+java/backend/*.log
+java/backend/backend-run*.log
+
+# Secrets and local config
+.env
+*.env
+java/backend/src/main/resources/application-local.properties
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
